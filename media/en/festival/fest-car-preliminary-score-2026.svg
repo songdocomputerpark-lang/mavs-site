@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2944" height="1924" viewBox="0 0 1472 962" font-family="Arial, sans-serif" font-size="19" fill="#141727">
+<title>Preliminary Score Sheet</title>
+<rect width="1472" height="962" fill="white"/>
+<rect x="17" y="17" width="1438" height="106" fill="none" stroke="#131524" stroke-width="3"/>
+<text x="42" y="80" font-weight="700" font-size="32">Team  ___________________    Preliminary Score Sheet</text>
+<path d="M953 17 L953 123" stroke="#858694"/>
+<text x="971" y="80" font-weight="700" font-size="26">Score  _______</text>
+<path d="M1204 17 L1204 123" stroke="#858694"/>
+<text x="1222" y="80" font-weight="700" font-size="26">Rank  _______</text>
+<rect x="17" y="146" width="1438" height="47" fill="#2A2C5D" stroke="none" stroke-width="1"/>
+<text x="269" y="177" text-anchor="middle" font-weight="700" fill="white" font-size="21">Scoring Criterion</text>
+<text x="657" y="177" text-anchor="middle" font-weight="700" fill="white" font-size="21">Notes</text>
+<text x="1124" y="177" text-anchor="middle" font-weight="700" fill="white" font-size="21">Details</text>
+<path d="M17 193 L1455 193" stroke="#858694"/>
+<path d="M275 193 L275 242" stroke="#858694"/>
+<path d="M522 193 L522 242" stroke="#858694"/>
+<path d="M792 193 L792 242" stroke="#858694"/>
+<text x="32" y="224.5" font-weight="700">A. Lane encroachment</text>
+<text x="290" y="224.5" >____ times    − ____ pts</text>
+<text x="807" y="224.5" >Deduct <tspan fill="#BC1B23" font-weight="700">1 point per occurrence</tspan>.</text>
+<path d="M17 242 L1455 242" stroke="#858694"/>
+<path d="M275 242 L275 337" stroke="#858694"/>
+<path d="M522 242 L522 337" stroke="#858694"/>
+<path d="M792 242 L792 337" stroke="#858694"/>
+<text x="32" y="284.5" font-weight="700">B. Continued lane</text>
+<text x="32" y="308.5" font-weight="700">encroachment</text>
+<text x="290" y="296.5" >____ times    − ____ pts</text>
+<text x="807" y="272.5" >Deduct <tspan fill="#BC1B23" font-weight="700">1 additional point per second</tspan> of encroachment.</text>
+<text x="807" y="296.5" >If the vehicle then leaves the lane, also apply the lane</text>
+<text x="807" y="320.5" >departure penalty.</text>
+<path d="M17 337 L1455 337" stroke="#858694"/>
+<path d="M275 337 L275 406" stroke="#858694"/>
+<path d="M522 337 L522 406" stroke="#858694"/>
+<path d="M792 337 L792 406" stroke="#858694"/>
+<text x="32" y="378.5" font-weight="700">C. Lane departure</text>
+<text x="290" y="378.5" >____ times    − ____ pts</text>
+<text x="807" y="366.5" >Deduct <tspan fill="#BC1B23" font-weight="700">10 points per departure</tspan>.</text>
+<text x="807" y="390.5" >Restart from the position designated by the judges.</text>
+<path d="M17 406 L1455 406" stroke="#858694"/>
+<path d="M275 406 L275 475" stroke="#858694"/>
+<path d="M522 406 L522 475" stroke="#858694"/>
+<path d="M792 406 L792 475" stroke="#858694"/>
+<text x="32" y="447.5" font-weight="700">D. Pit</text>
+<text x="290" y="447.5" >____ times    − ____ pts</text>
+<text x="807" y="435.5" >Deduct <tspan fill="#BC1B23" font-weight="700">3 points</tspan> for a failed attempt.</text>
+<text x="807" y="459.5" >Restart from the position designated by the judges.</text>
+<path d="M275 530 L522 530" stroke="#858694"/>
+<path d="M17 475 L1455 475" stroke="#858694"/>
+<path d="M275 475 L275 585" stroke="#858694"/>
+<path d="M522 475 L522 585" stroke="#858694"/>
+<path d="M792 475 L792 585" stroke="#858694"/>
+<text x="32" y="537" font-weight="700">E. Starting lights</text>
+<text x="290" y="513" >1.   − ______ pts</text>
+<text x="290" y="561" >2.   + ______ pts</text>
+<text x="537" y="513" >□  False start</text>
+<text x="537" y="537" >□  Successful start</text>
+<text x="537" y="561" >□  Late start</text>
+<text x="807" y="501" >1. Start before the signal: <tspan fill="#BC1B23" font-weight="700">deduct 4 points</tspan>.</text>
+<text x="807" y="525" >2. Start on signal: <tspan fill="#164DC2" font-weight="700">award 4 points</tspan>.</text>
+<text x="807" y="549" >3. Late start: reset the timer and restart manually.</text>
+<text x="807" y="573" >    No points added or deducted.</text>
+<path d="M17 585 L1455 585" stroke="#858694"/>
+<path d="M275 585 L275 657" stroke="#858694"/>
+<path d="M522 585 L522 657" stroke="#858694"/>
+<path d="M792 585 L792 657" stroke="#858694"/>
+<text x="32" y="628" font-weight="700">F. Tunnel</text>
+<text x="290" y="628" >+ ______ pts</text>
+<text x="807" y="616" >Successful passage: <tspan fill="#164DC2" font-weight="700">award 5 points</tspan>.</text>
+<text x="807" y="640" >Restart from the position designated by the judges.</text>
+<path d="M17 657 L1455 657" stroke="#858694"/>
+<path d="M275 657 L275 729" stroke="#858694"/>
+<path d="M522 657 L522 729" stroke="#858694"/>
+<path d="M792 657 L792 729" stroke="#858694"/>
+<text x="32" y="700" font-weight="700">G. Obstacle section</text>
+<text x="290" y="700" >+ ______ pts</text>
+<text x="807" y="688" >Successful passage: <tspan fill="#164DC2" font-weight="700">award 10 points</tspan>.</text>
+<text x="807" y="712" >Restart from the position designated by the judges.</text>
+<rect x="17" y="729" width="1438" height="72" fill="#FFF6CA" stroke="none" stroke-width="1"/>
+<path d="M17 729 L1455 729" stroke="#858694"/>
+<path d="M275 729 L275 801" stroke="#858694"/>
+<path d="M522 729 L522 801" stroke="#858694"/>
+<path d="M792 729 L792 801" stroke="#858694"/>
+<text x="32" y="772" font-weight="700">H. Completion time</text>
+<text x="290" y="772" >+ ______ pts</text>
+<text x="537" y="772" >____ min   ____ sec</text>
+<text x="807" y="760" >Rank the 8 schools by time, fastest first.</text>
+<text x="807" y="784" >Award 15, 12, 10, 8, 6, 4, 2, 1 points in order. Mark X if unfinished.</text>
+<rect x="17" y="801" width="1438" height="57" fill="#E4E4E7" stroke="none" stroke-width="1"/>
+<path d="M17 801 L1455 801" stroke="#858694"/>
+<path d="M275 801 L275 858" stroke="#858694"/>
+<path d="M522 801 L522 858" stroke="#858694"/>
+<text x="32" y="836.5" font-weight="700">Total driving score</text>
+<text x="290" y="836.5" font-weight="700">__________ points</text>
+<text x="537" y="836.5" font-weight="700" font-size="21">100 (base) − [ A + B + C + D + E1 ] + [ E2 + F + G + H ]</text>
+<path d="M17 858 L1455 858" stroke="#858694"/>
+<path d="M275 858 L275 944" stroke="#858694"/>
+<path d="M522 858 L522 944" stroke="#858694"/>
+<path d="M792 858 L792 944" stroke="#858694"/>
+<text x="32" y="908" font-weight="700">Other</text>
+<text x="290" y="908" >Disqualified?  ______</text>
+<text x="537" y="908" >Reason:</text>
+<text x="807" y="896" >Disqualification: three or more lane departures, exceeding</text>
+<text x="807" y="920" >the time limit or cheating.</text>
+<path d="M522 146 L522 193" stroke="#858694"/>
+<path d="M792 146 L792 193" stroke="#858694"/>
+<rect x="17" y="146" width="1438" height="798" fill="none" stroke="#131524" stroke-width="3"/>
+</svg>

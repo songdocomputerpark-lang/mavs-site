@@ -1,0 +1,26 @@
+<svg width="152" height="171" viewBox="0 0 152 171" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M135.31 15.3438L146.469 15.3438C149.166 15.3438 151.352 17.5296 151.352 20.226V57.1913C151.352 59.8877 149.166 62.0735 146.469 62.0735H135.31" stroke-width="0.69746" stroke="black"/>
+<path d="M16.3931 61.375H5.23378C2.53741 61.375 0.351562 63.5608 0.351562 66.2572L0.351562 103.223C0.351562 105.919 2.53741 108.105 5.23378 108.105H16.3931" stroke-width="0.69746" stroke="black"/>
+<rect x="17.0959" y="47.4279" width="47.4273" height="28.5958" rx="4.18476" stroke-width="1.39492" stroke="#2883B7"/>
+<rect x="16.3984" width="48.8222" height="29.9908" rx="4.88222" fill="#2883B7"/>
+<rect x="86.8359" width="48.8222" height="29.9908" rx="4.88222" fill="#D53625"/>
+<rect x="87.5334" y="47.4279" width="47.4273" height="28.5958" rx="4.18476" stroke-width="1.39492" stroke="#D53625"/>
+<rect x="17.0959" y="94.1545" width="47.4273" height="28.5958" rx="4.18476" stroke-width="1.39492" stroke="#2883B7"/>
+<rect x="17.0959" y="140.889" width="117.871" height="28.5958" rx="4.18476" stroke-width="1.39492" stroke="#4A4A4A"/>
+<g font-family="Arial, sans-serif" font-size="7.6" fill="black" text-anchor="middle">
+  <g font-weight="bold" fill="white">
+    <text x="40.8" y="17.5">Affirmative</text>
+    <text x="111.2" y="17.5">Negative</text>
+  </g>
+  <text x="40.8" y="59">Opening<tspan x="40.8" dy="10" font-size="6.5">(10 min)</tspan></text>
+  <text x="111.2" y="59">Rebuttal<tspan x="111.2" dy="10" font-size="6.5">(15 min)</tspan></text>
+  <text x="40.8" y="106">Rejoinder<tspan x="40.8" dy="10" font-size="6.5">(5 min)</tspan></text>
+  <text x="76" y="153">Q&amp;A with the judges<tspan x="76" dy="9" font-size="6.3">The judges decide the winner afterward.</tspan></text>
+</g>
+<line x1="0.351563" y1="14.995" x2="16.3931" y2="14.995" stroke-width="0.69746" stroke="black"/>
+<line x1="65.2109" y1="14.995" x2="86.8322" y2="14.995" stroke-width="0.69746" stroke="black"/>
+<line x1="65.2109" y1="61.7255" x2="86.8322" y2="61.7255" stroke-width="0.69746" stroke="black"/>
+<line x1="65.2109" y1="107.757" x2="75.6728" y2="107.757" stroke-width="0.69746" stroke="black"/>
+<circle cx="2.09521" cy="14.9936" r="1.74365" fill="black"/>
+<circle cx="76.0327" cy="107.755" r="1.74365" fill="black"/>
+</svg>

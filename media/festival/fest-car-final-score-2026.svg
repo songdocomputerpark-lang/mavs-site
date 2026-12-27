@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2944" height="1924" viewBox="0 0 1472 962" font-family="'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="19" fill="#141727">
+<title>2026년 결승 심사표</title>
+<rect width="1472" height="962" fill="white"/>
+<rect x="17" y="17" width="1438" height="86" fill="none" stroke="#131524" stroke-width="3"/>
+<text x="42" y="70" font-weight="700" font-size="32">[ ________________________ ] 팀 결승 심사표</text>
+<path d="M953 17 L953 103" stroke="#858694"/>
+<text x="971" y="70" font-weight="700" font-size="26">점수  _______</text>
+<path d="M1204 17 L1204 103" stroke="#858694"/>
+<text x="1222" y="70" font-weight="700" font-size="26">등수  _______</text>
+<rect x="17" y="126" width="1438" height="47" fill="#2A2C5D" stroke="none" stroke-width="1"/>
+<text x="269" y="157" text-anchor="middle" font-weight="700" fill="white" font-size="21">채점 요소</text>
+<text x="657" y="157" text-anchor="middle" font-weight="700" fill="white" font-size="21">메모</text>
+<text x="1124" y="157" text-anchor="middle" font-weight="700" fill="white" font-size="21">세부 요소</text>
+<path d="M17 173 L1455 173" stroke="#858694"/>
+<path d="M275 173 L275 222" stroke="#858694"/>
+<path d="M522 173 L522 222" stroke="#858694"/>
+<path d="M792 173 L792 222" stroke="#858694"/>
+<text x="32" y="204.5" font-weight="700">A. 차선 침범</text>
+<text x="290" y="204.5" >____회  ______점 감점</text>
+<text x="807" y="204.5" >차선 침범 시 <tspan fill="#BC1B23" font-weight="700">1회당 1점 감점</tspan></text>
+<path d="M17 222 L1455 222" stroke="#858694"/>
+<path d="M275 222 L275 272" stroke="#858694"/>
+<path d="M522 222 L522 272" stroke="#858694"/>
+<path d="M792 222 L792 272" stroke="#858694"/>
+<text x="32" y="254" font-weight="700">B. 침범 상태에서 주행</text>
+<text x="290" y="254" >____회  ______점 감점</text>
+<text x="807" y="254" >차선 침범 상태에서 <tspan fill="#BC1B23" font-weight="700">1초당 1점씩 추가 감점</tspan></text>
+<path d="M17 272 L1455 272" stroke="#858694"/>
+<path d="M275 272 L275 321" stroke="#858694"/>
+<path d="M522 272 L522 321" stroke="#858694"/>
+<path d="M792 272 L792 321" stroke="#858694"/>
+<text x="32" y="303.5" font-weight="700">C. 차선 이탈</text>
+<text x="290" y="303.5" >____회  ______점 감점</text>
+<text x="807" y="303.5" >차선 이탈 시 <tspan fill="#BC1B23" font-weight="700">1회당 10점 감점</tspan></text>
+<path d="M17 321 L1455 321" stroke="#858694"/>
+<path d="M275 321 L275 370" stroke="#858694"/>
+<path d="M522 321 L522 370" stroke="#858694"/>
+<path d="M792 321 L792 370" stroke="#858694"/>
+<text x="32" y="352.5" font-weight="700">D. 피트</text>
+<text x="290" y="352.5" >____회  ______점 감점</text>
+<text x="807" y="352.5" >실패 시 <tspan fill="#BC1B23" font-weight="700">3점 감점</tspan></text>
+<path d="M275 425 L522 425" stroke="#858694"/>
+<path d="M17 370 L1455 370" stroke="#858694"/>
+<path d="M275 370 L275 480" stroke="#858694"/>
+<path d="M522 370 L522 480" stroke="#858694"/>
+<path d="M792 370 L792 480" stroke="#858694"/>
+<text x="32" y="432" font-weight="700">E. 스타팅 라이트</text>
+<text x="290" y="408" >1.  ______점 감점</text>
+<text x="290" y="456" >2.  ______점 추가</text>
+<text x="537" y="408" >□  부정 출발</text>
+<text x="537" y="432" >□  성공</text>
+<text x="537" y="456" >□  시간 지연 실패</text>
+<text x="807" y="408" >1. 신호보다 빨리 부정 출발하면 <tspan fill="#BC1B23" font-weight="700">4점 감점</tspan></text>
+<text x="807" y="432" >2. 신호에 맞추어 출발 성공하면 <tspan fill="#164DC2" font-weight="700">4점 부여</tspan></text>
+<text x="807" y="456" >3. 시간 지연으로 실패하면 시간 초기화 후 수동으로 재출발. 가감점 없음.</text>
+<path d="M275 532 L522 532" stroke="#858694"/>
+<path d="M17 480 L1455 480" stroke="#858694"/>
+<path d="M275 480 L275 584" stroke="#858694"/>
+<path d="M522 480 L522 584" stroke="#858694"/>
+<path d="M792 480 L792 584" stroke="#858694"/>
+<text x="32" y="539" font-weight="700">F. 돌발 장애물</text>
+<text x="290" y="515" >1.  ______점 감점</text>
+<text x="290" y="563" >2.  ______점 추가</text>
+<text x="537" y="515" >□  충돌</text>
+<text x="537" y="539" >□  성공</text>
+<text x="537" y="563" >□  거리 조절 실패</text>
+<text x="807" y="515" >1. 장애물과 충돌하면 <tspan fill="#BC1B23" font-weight="700">4점 감점</tspan></text>
+<text x="807" y="539" >2. 장애물과 근접하여 정지에 성공하면 <tspan fill="#164DC2" font-weight="700">4점 부여</tspan></text>
+<text x="807" y="563" >3. 거리 조절로 실패하면 가감점 없음</text>
+<path d="M17 584 L1455 584" stroke="#858694"/>
+<path d="M275 584 L275 634" stroke="#858694"/>
+<path d="M522 584 L522 634" stroke="#858694"/>
+<path d="M792 584 L792 634" stroke="#858694"/>
+<text x="32" y="616" font-weight="700">G. 속도 준수</text>
+<text x="290" y="616" >______점 추가</text>
+<text x="807" y="616" >속도를 4 미만으로 유지하면 <tspan fill="#164DC2" font-weight="700">4점 부여</tspan></text>
+<path d="M17 634 L1455 634" stroke="#858694"/>
+<path d="M275 634 L275 682" stroke="#858694"/>
+<path d="M522 634 L522 682" stroke="#858694"/>
+<path d="M792 634 L792 682" stroke="#858694"/>
+<text x="32" y="665" font-weight="700">H. 터널</text>
+<text x="290" y="665" >______점 추가</text>
+<text x="807" y="665" >성공하면 <tspan fill="#164DC2" font-weight="700">5점 부여</tspan></text>
+<path d="M17 682 L1455 682" stroke="#858694"/>
+<path d="M275 682 L275 734" stroke="#858694"/>
+<path d="M522 682 L522 734" stroke="#858694"/>
+<path d="M792 682 L792 734" stroke="#858694"/>
+<text x="32" y="715" font-weight="700">I. 장애물 구간</text>
+<text x="290" y="715" >____회  ______점 추가</text>
+<text x="807" y="715" >A구역 성공하면 <tspan fill="#164DC2" font-weight="700">5점 부여</tspan>, B구역 성공하면 <tspan fill="#164DC2" font-weight="700">5점 부여</tspan></text>
+<rect x="17" y="734" width="1438" height="67" fill="#FFF6CA" stroke="none" stroke-width="1"/>
+<path d="M17 734 L1455 734" stroke="#858694"/>
+<path d="M275 734 L275 801" stroke="#858694"/>
+<path d="M522 734 L522 801" stroke="#858694"/>
+<path d="M792 734 L792 801" stroke="#858694"/>
+<text x="32" y="774.5" font-weight="700">J. 주행 완주 시간</text>
+<text x="290" y="774.5" >______점 추가</text>
+<text x="537" y="774.5" >( _____ )분  ( _____ )초</text>
+<text x="807" y="762.5" >※ 3개 학교 상대 평가</text>
+<text x="807" y="786.5" >시간 순서대로 15, 12, 10점씩 부여(완주 실패 시 X)</text>
+<rect x="17" y="801" width="1438" height="57" fill="#E4E4E7" stroke="none" stroke-width="1"/>
+<path d="M17 801 L1455 801" stroke="#858694"/>
+<path d="M275 801 L275 858" stroke="#858694"/>
+<path d="M522 801 L522 858" stroke="#858694"/>
+<text x="32" y="836.5" font-weight="700">주행 점수 합계</text>
+<text x="290" y="836.5" font-weight="700">____________점</text>
+<text x="537" y="836.5" font-weight="700" font-size="21">100점(기본 점수) − [ A + B + C + D + E1 + F1 ] + [ E2 + F2 + G + H + I + J ]</text>
+<path d="M17 858 L1455 858" stroke="#858694"/>
+<path d="M275 858 L275 944" stroke="#858694"/>
+<path d="M522 858 L522 944" stroke="#858694"/>
+<path d="M792 858 L792 944" stroke="#858694"/>
+<text x="32" y="908" font-weight="700">기타</text>
+<text x="290" y="908" >실격 여부 ( _______ )</text>
+<text x="537" y="908" >실격 사유</text>
+<text x="807" y="896" >※ 실격 기준</text>
+<text x="807" y="920" >차선 이탈 3회 이상, 주행 시간 일정 시간 초과, 부정행위 시</text>
+<path d="M522 126 L522 173" stroke="#858694"/>
+<path d="M792 126 L792 173" stroke="#858694"/>
+<rect x="17" y="126" width="1438" height="818" fill="none" stroke="#131524" stroke-width="3"/>
+</svg>
